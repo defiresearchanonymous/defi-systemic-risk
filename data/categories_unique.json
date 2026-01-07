@@ -1,0 +1,305 @@
+{
+  "total_unique_categories": 75,
+  "categories": [
+    {
+      "category": "Dexs",
+      "protocol_count": 1636
+    },
+    {
+      "category": "Lending",
+      "protocol_count": 522
+    },
+    {
+      "category": "Yield",
+      "protocol_count": 457
+    },
+    {
+      "category": "Derivatives",
+      "protocol_count": 288
+    },
+    {
+      "category": "Liquid Staking",
+      "protocol_count": 231
+    },
+    {
+      "category": "CDP",
+      "protocol_count": 192
+    },
+    {
+      "category": "Yield Aggregator",
+      "protocol_count": 161
+    },
+    {
+      "category": "Farm",
+      "protocol_count": 143
+    },
+    {
+      "category": "Bridge",
+      "protocol_count": 126
+    },
+    {
+      "category": "RWA",
+      "protocol_count": 102
+    },
+    {
+      "category": "Launchpad",
+      "protocol_count": 76
+    },
+    {
+      "category": "CEX",
+      "protocol_count": 74
+    },
+    {
+      "category": "Canonical Bridge",
+      "protocol_count": 66
+    },
+    {
+      "category": "Indexes",
+      "protocol_count": 62
+    },
+    {
+      "category": "Prediction Market",
+      "protocol_count": 55
+    },
+    {
+      "category": "SoFi",
+      "protocol_count": 55
+    },
+    {
+      "category": "Algo-Stables",
+      "protocol_count": 53
+    },
+    {
+      "category": "Liquidity manager",
+      "protocol_count": 53
+    },
+    {
+      "category": "Onchain Capital Allocator",
+      "protocol_count": 52
+    },
+    {
+      "category": "Options",
+      "protocol_count": 48
+    },
+    {
+      "category": "Reserve Currency",
+      "protocol_count": 48
+    },
+    {
+      "category": "Risk Curators",
+      "protocol_count": 42
+    },
+    {
+      "category": "Leveraged Farming",
+      "protocol_count": 39
+    },
+    {
+      "category": "Synthetics",
+      "protocol_count": 36
+    },
+    {
+      "category": "Basis Trading",
+      "protocol_count": 31
+    },
+    {
+      "category": "Cross Chain Bridge",
+      "protocol_count": 31
+    },
+    {
+      "category": "Staking Pool",
+      "protocol_count": 31
+    },
+    {
+      "category": "Liquid Restaking",
+      "protocol_count": 29
+    },
+    {
+      "category": "Gaming",
+      "protocol_count": 28
+    },
+    {
+      "category": "NFT Lending",
+      "protocol_count": 28
+    },
+    {
+      "category": "Services",
+      "protocol_count": 27
+    },
+    {
+      "category": "Chain",
+      "protocol_count": 26
+    },
+    {
+      "category": "NFT Marketplace",
+      "protocol_count": 26
+    },
+    {
+      "category": "Insurance",
+      "protocol_count": 22
+    },
+    {
+      "category": "Privacy",
+      "protocol_count": 22
+    },
+    {
+      "category": "Payments",
+      "protocol_count": 21
+    },
+    {
+      "category": "Options Vault",
+      "protocol_count": 19
+    },
+    {
+      "category": "Luck Games",
+      "protocol_count": 17
+    },
+    {
+      "category": "RWA Lending",
+      "protocol_count": 15
+    },
+    {
+      "category": "Restaking",
+      "protocol_count": 14
+    },
+    {
+      "category": "Token Locker",
+      "protocol_count": 12
+    },
+    {
+      "category": "Ponzi",
+      "protocol_count": 10
+    },
+    {
+      "category": "DEX Aggregator",
+      "protocol_count": 9
+    },
+    {
+      "category": "Governance Incentives",
+      "protocol_count": 9
+    },
+    {
+      "category": "Uncollateralized Lending",
+      "protocol_count": 8
+    },
+    {
+      "category": "Yield Lottery",
+      "protocol_count": 8
+    },
+    {
+      "category": "Anchor BTC",
+      "protocol_count": 7
+    },
+    {
+      "category": "Dual-Token Stablecoin",
+      "protocol_count": 7
+    },
+    {
+      "category": "Partially Algorithmic Stablecoin",
+      "protocol_count": 7
+    },
+    {
+      "category": "Restaked BTC",
+      "protocol_count": 7
+    },
+    {
+      "category": "AI Agents",
+      "protocol_count": 6
+    },
+    {
+      "category": "DCA Tools",
+      "protocol_count": 4
+    },
+    {
+      "category": "Decentralized BTC",
+      "protocol_count": 4
+    },
+    {
+      "category": "CeDeFi",
+      "protocol_count": 3
+    },
+    {
+      "category": "DAO Service Provider",
+      "protocol_count": 3
+    },
+    {
+      "category": "OTC Marketplace",
+      "protocol_count": 3
+    },
+    {
+      "category": "Bug Bounty",
+      "protocol_count": 2
+    },
+    {
+      "category": "CDP Manager",
+      "protocol_count": 2
+    },
+    {
+      "category": "Liquidations",
+      "protocol_count": 2
+    },
+    {
+      "category": "Liquidity Automation",
+      "protocol_count": 2
+    },
+    {
+      "category": "NftFi",
+      "protocol_count": 2
+    },
+    {
+      "category": "Charity Fundraising",
+      "protocol_count": 1
+    },
+    {
+      "category": "Collateral Management",
+      "protocol_count": 1
+    },
+    {
+      "category": "Developer Tools",
+      "protocol_count": 1
+    },
+    {
+      "category": "DOR",
+      "protocol_count": 1
+    },
+    {
+      "category": "Exotic Options",
+      "protocol_count": 1
+    },
+    {
+      "category": "Interface",
+      "protocol_count": 1
+    },
+    {
+      "category": "NFT Automated Strategies",
+      "protocol_count": 1
+    },
+    {
+      "category": "Physical TCG",
+      "protocol_count": 1
+    },
+    {
+      "category": "Stablecoin Issuer",
+      "protocol_count": 1
+    },
+    {
+      "category": "Staking Rental",
+      "protocol_count": 1
+    },
+    {
+      "category": "Telegram Bot",
+      "protocol_count": 1
+    },
+    {
+      "category": "Trading App",
+      "protocol_count": 1
+    },
+    {
+      "category": "Treasury Manager",
+      "protocol_count": 1
+    },
+    {
+      "category": "ve-Incentive Automator",
+      "protocol_count": 1
+    }
+  ]
+}
